@@ -2,10 +2,10 @@
   "contract": 1,
   "source": "nano",
   "suite": "browser-chromium",
-  "commit": "2a8306c",
+  "commit": "97814ef",
   "branch": "main",
-  "run_id": "46275564408",
-  "finished_at": "2026-11-29T14:58:25.218Z",
+  "run_id": "46275864975",
+  "finished_at": "2026-11-29T15:05:19.128Z",
   "results": [
     {
       "test_id": "browser: NanoVM boots from bytes and runs BusyBox",
@@ -15,7 +15,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46275564408"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46275864975"
     },
     {
       "test_id": "browser: fork/exec pipelines and files in the guest",
@@ -27,7 +27,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46275564408"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46275864975"
     },
     {
       "test_id": "browser: guest crash reports a signal, the VM stays usable",
@@ -36,7 +36,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46275564408"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46275864975"
     },
     {
       "test_id": "browser: virtual server: a 64 KiB request round-trips",
@@ -46,7 +46,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46275564408"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46275864975"
     },
     {
       "test_id": "browser: wasm tier: a wasip1 app (rg --files) runs in a worker",
@@ -57,7 +57,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46275564408"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46275864975"
     }
   ]
 }
