@@ -2,10 +2,10 @@
   "contract": 1,
   "source": "nano",
   "suite": "browser-chromium",
-  "commit": "1c2fc6c",
+  "commit": "8a81b5a",
   "branch": "main",
-  "run_id": "46290673783",
-  "finished_at": "2026-11-29T17:42:18.494Z",
+  "run_id": "46291264733",
+  "finished_at": "2026-11-29T17:48:04.657Z",
   "results": [
     {
       "test_id": "browser: NanoVM boots from bytes and runs BusyBox",
@@ -15,7 +15,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46290673783"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46291264733"
     },
     {
       "test_id": "browser: fork/exec pipelines and files in the guest",
@@ -27,7 +27,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46290673783"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46291264733"
     },
     {
       "test_id": "browser: concurrent processes (fork: instances): yes | head -1, a job + wait",
@@ -38,7 +38,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46290673783"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46291264733"
     },
     {
       "test_id": "browser: guest crash reports a signal, the VM stays usable",
@@ -47,7 +47,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46290673783"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46291264733"
     },
     {
       "test_id": "browser: virtual server: a 64 KiB request round-trips",
@@ -57,7 +57,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46290673783"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46291264733"
     },
     {
       "test_id": "browser: wasm tier: a wasip1 app (rg --files) runs in a worker",
@@ -68,7 +68,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46290673783"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46291264733"
     }
   ]
 }
