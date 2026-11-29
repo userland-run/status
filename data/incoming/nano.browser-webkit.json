@@ -1,0 +1,63 @@
+{
+  "contract": 1,
+  "source": "nano",
+  "suite": "browser-webkit",
+  "commit": "ce1d445",
+  "branch": "main",
+  "run_id": "46236702904",
+  "finished_at": "2026-11-29T07:11:18.259Z",
+  "results": [
+    {
+      "test_id": "browser: NanoVM boots from bytes and runs BusyBox",
+      "features": [
+        "emulator.elf.load",
+        "busybox.echo"
+      ],
+      "status": "passed",
+      "retries": 0,
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46236702904"
+    },
+    {
+      "test_id": "browser: fork/exec pipelines and files in the guest",
+      "features": [
+        "emulator.process.fork",
+        "emulator.process.execve",
+        "emulator.ipc.pipe",
+        "busybox.shell.ash"
+      ],
+      "status": "passed",
+      "retries": 0,
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46236702904"
+    },
+    {
+      "test_id": "browser: guest crash reports a signal, the VM stays usable",
+      "features": [
+        "emulator.process.exit"
+      ],
+      "status": "passed",
+      "retries": 0,
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46236702904"
+    },
+    {
+      "test_id": "browser: virtual server: a 64 KiB request round-trips",
+      "features": [
+        "emulator.net.socket",
+        "emulator.net.bind-listen-accept"
+      ],
+      "status": "passed",
+      "retries": 0,
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46236702904"
+    },
+    {
+      "test_id": "browser: wasm tier: a wasip1 app (rg --files) runs in a worker",
+      "features": [
+        "wasm.wasip1.run",
+        "wasm.spawn",
+        "wasm.stdio"
+      ],
+      "status": "passed",
+      "retries": 0,
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46236702904"
+    }
+  ]
+}
