@@ -2,10 +2,10 @@
   "contract": 1,
   "source": "nano",
   "suite": "cargo-unit",
-  "commit": "87ee538",
+  "commit": "d8cc935",
   "branch": "main",
-  "run_id": "46370489525",
-  "finished_at": "2026-11-30T07:01:25.960Z",
+  "run_id": "46374609937",
+  "finished_at": "2026-11-30T07:34:07.130Z",
   "results": [
     {
       "test_id": "decode::rvc_golden::rvc_matches_binutils",
@@ -13,9 +13,9 @@
         "emulator.cpu.decode-rvc"
       ],
       "status": "passed",
-      "duration_ms": 7,
+      "duration_ms": 8,
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46370489525"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46374609937"
     },
     {
       "test_id": "decode::tests::c_addi_expands_to_opimm",
@@ -23,9 +23,9 @@
         "emulator.cpu.decode-rvc"
       ],
       "status": "passed",
-      "duration_ms": 5,
+      "duration_ms": 6,
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46370489525"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46374609937"
     },
     {
       "test_id": "decode::tests::c_lw_expands_to_load_opcode",
@@ -33,19 +33,9 @@
         "emulator.cpu.decode-rvc"
       ],
       "status": "passed",
-      "duration_ms": 5,
+      "duration_ms": 6,
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46370489525"
-    },
-    {
-      "test_id": "decode::tests::c_sw_expands_to_store_opcode",
-      "features": [
-        "emulator.cpu.decode-rvc"
-      ],
-      "status": "passed",
-      "duration_ms": 5,
-      "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46370489525"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46374609937"
     },
     {
       "test_id": "decode::tests::c_nop_is_canonical_nop",
@@ -53,19 +43,19 @@
         "emulator.cpu.decode-rvc"
       ],
       "status": "passed",
-      "duration_ms": 5,
+      "duration_ms": 6,
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46370489525"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46374609937"
     },
     {
-      "test_id": "decode::tests::illegal_compressed_returns_zero",
+      "test_id": "decode::tests::c_sw_expands_to_store_opcode",
       "features": [
         "emulator.cpu.decode-rvc"
       ],
       "status": "passed",
-      "duration_ms": 5,
+      "duration_ms": 7,
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46370489525"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46374609937"
     },
     {
       "test_id": "decode::tests::non_compressed_returns_zero",
@@ -75,7 +65,17 @@
       "status": "passed",
       "duration_ms": 5,
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46370489525"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46374609937"
+    },
+    {
+      "test_id": "decode::tests::illegal_compressed_returns_zero",
+      "features": [
+        "emulator.cpu.decode-rvc"
+      ],
+      "status": "passed",
+      "duration_ms": 7,
+      "retries": 0,
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46374609937"
     },
     {
       "test_id": "types::tests::a0_and_sp_register_offsets",
@@ -83,29 +83,19 @@
         "emulator.types.layout"
       ],
       "status": "passed",
-      "duration_ms": 4,
+      "duration_ms": 5,
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46370489525"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46374609937"
     },
     {
-      "test_id": "types::tests::fsrequest_path_buffers_are_256",
+      "test_id": "types::tests::abi2_layout",
       "features": [
         "emulator.types.layout"
       ],
       "status": "passed",
-      "duration_ms": 10,
+      "duration_ms": 5,
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46370489525"
-    },
-    {
-      "test_id": "types::tests::host_shared_offsets_are_stable",
-      "features": [
-        "emulator.types.layout"
-      ],
-      "status": "passed",
-      "duration_ms": 8,
-      "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46370489525"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46374609937"
     },
     {
       "test_id": "types::tests::vm_size_is_locked",
@@ -115,7 +105,7 @@
       "status": "passed",
       "duration_ms": 5,
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46370489525"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46374609937"
     }
   ]
 }
