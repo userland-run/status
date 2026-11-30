@@ -2,10 +2,10 @@
   "contract": 1,
   "source": "nano",
   "suite": "node-harness",
-  "commit": "b6e902b",
+  "commit": "145be72",
   "branch": "main",
-  "run_id": "46405999707",
-  "finished_at": "2026-11-30T11:08:31.774Z",
+  "run_id": "46406172005",
+  "finished_at": "2026-11-30T11:15:38.326Z",
   "results": [
     {
       "test_id": "MemFS unit tests",
@@ -14,17 +14,18 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "Net bridge streaming unit tests",
       "features": [
         "kernel.net.ports",
-        "nodert.net.llm"
+        "nodert.net.llm",
+        "catalog.net.bridge"
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "kernel/test_bus",
@@ -34,7 +35,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "kernel/test_caps_bypass",
@@ -44,7 +45,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "kernel/test_cas",
@@ -53,7 +54,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "kernel/test_kernel",
@@ -63,7 +64,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "kernel/test_memfs_diff",
@@ -73,7 +74,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "kernel/test_net_ports",
@@ -82,7 +83,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "kernel/test_proc_caps",
@@ -92,7 +93,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "kernel/test_proc_plumbing",
@@ -102,7 +103,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "kernel/test_sab",
@@ -111,7 +112,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "kernel/test_services",
@@ -122,7 +123,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "kernel/test_tar",
@@ -131,7 +132,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "kernel/test_vfs_kernel",
@@ -141,7 +142,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "kernel/test_vfs_memfs",
@@ -150,7 +151,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "nodert smoke",
@@ -161,7 +162,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "nodert differential",
@@ -173,7 +174,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "nodert ordering harness",
@@ -183,7 +184,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "nodert engine selector",
@@ -192,7 +193,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "nodert lib-loader",
@@ -202,7 +203,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "nodert cross-tier spawn",
@@ -211,7 +212,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "nodert real-tool: tsc",
@@ -220,7 +221,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "nodert real-app: opencode",
@@ -229,7 +230,7 @@
       ],
       "status": "skipped",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "nodert upstream-verbatim",
@@ -239,7 +240,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "nodert net+http",
@@ -249,7 +250,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "nodert outbound",
@@ -259,7 +260,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "nodert SIGKILL across tiers",
@@ -268,7 +269,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "node → wasm cross-tier",
@@ -279,7 +280,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "CAS ↔ nodert",
@@ -288,7 +289,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "nodert LLM bridge",
@@ -297,7 +298,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "wasm tier",
@@ -309,11 +310,12 @@
         "wasm.preopen.escape",
         "wasm.inspect",
         "wasm.cache",
-        "wasm.threads"
+        "wasm.threads",
+        "wasm.stats"
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "WASI service runner",
@@ -323,7 +325,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "wasm-app runner (rg)",
@@ -332,7 +334,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "WASI shim syscalls",
@@ -341,7 +343,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "fuzz smoke (JS parsers)",
@@ -351,7 +353,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "fuzz smoke (emulator)",
@@ -363,7 +365,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "shell → wasm-app execve bridge",
@@ -374,7 +376,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "wasm-app: photon",
@@ -383,7 +385,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "wasm-app: exifstrip",
@@ -392,7 +394,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "wasi-testsuite (wasip1)",
@@ -401,7 +403,7 @@
       ],
       "status": "skipped",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "nodert ESM loader",
@@ -410,7 +412,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "nodert worker_threads + fs.watch",
@@ -420,7 +422,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "nodert cross-tier chain",
@@ -430,7 +432,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "nodert ↔ real BusyBox cross-tier",
@@ -441,7 +443,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "kernel-native applets difftest",
@@ -452,7 +454,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "hello",
@@ -461,7 +463,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "test_suite",
@@ -470,7 +472,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "test_rvc",
@@ -479,7 +481,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "test_memory",
@@ -488,7 +490,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "test_syscalls",
@@ -497,7 +499,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "test_float",
@@ -506,7 +508,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "test_fp_ieee",
@@ -515,7 +517,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "test_bitmanip",
@@ -524,7 +526,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "ISA conformance (riscv-tests)",
@@ -535,7 +537,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "busybox echo",
@@ -544,7 +546,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "busybox true",
@@ -553,7 +555,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "busybox false",
@@ -562,7 +564,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "busybox uname",
@@ -572,7 +574,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "busybox basename",
@@ -581,7 +583,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "busybox dirname",
@@ -590,7 +592,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "busybox cat",
@@ -599,7 +601,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "busybox head",
@@ -608,7 +610,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "busybox tail",
@@ -617,7 +619,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "busybox sort",
@@ -626,7 +628,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "busybox id",
@@ -635,7 +637,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "busybox pwd",
@@ -645,7 +647,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "busybox env",
@@ -654,7 +656,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "busybox whoami",
@@ -663,7 +665,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "busybox hostname",
@@ -672,7 +674,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "busybox printf",
@@ -681,7 +683,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "busybox seq",
@@ -690,7 +692,18 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
+    },
+    {
+      "test_id": "busybox ls",
+      "features": [
+        "busybox.ls",
+        "emulator.syscall.getdents64",
+        "emulator.syscall.newfstatat"
+      ],
+      "status": "passed",
+      "retries": 0,
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "shipped host",
@@ -708,7 +721,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "shipped host (fork: serialized)",
@@ -726,7 +739,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "concurrent processes (fork: instances)",
@@ -738,7 +751,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "parallel processes (Workers)",
@@ -750,7 +763,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "terminal (tty)",
@@ -762,7 +775,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "terminal (tty, fork: serialized)",
@@ -774,7 +787,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "VM sees kernel mounts",
@@ -786,7 +799,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "Alpine (dynamic musl)",
@@ -797,7 +810,7 @@
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     },
     {
       "test_id": "syscall differential vs Linux",
@@ -835,11 +848,23 @@
         "emulator.net.bind-listen-accept",
         "emulator.net.connect",
         "emulator.net.sendto-recvfrom",
-        "emulator.ipc.pipe"
+        "emulator.ipc.pipe",
+        "emulator.syscall.getdents64",
+        "emulator.syscall.readlinkat",
+        "emulator.syscall.renameat2",
+        "emulator.syscall.utimensat",
+        "emulator.syscall.chdir",
+        "emulator.syscall.epoll",
+        "emulator.syscall.mprotect",
+        "emulator.syscall.madvise",
+        "emulator.syscall.ppoll",
+        "emulator.net.socketpair",
+        "emulator.thread.futex",
+        "emulator.syscall.ioctl"
       ],
       "status": "passed",
       "retries": 0,
-      "trace_url": "https://github.com/userland-run/nano/actions/runs/46405999707"
+      "trace_url": "https://github.com/userland-run/nano/actions/runs/46406172005"
     }
   ]
 }
