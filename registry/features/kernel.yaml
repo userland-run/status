@@ -19,4 +19,4 @@
 - { id: kernel.svc.swc, title: "SWC / TypeScript type-strip service", area: kernel, status: shipped, level: tested, since: "2026-07" }
 - { id: kernel.svc.duckdb, title: "DuckDB service (backs node:sqlite)", area: kernel, status: partial, since: "2026-07", notes: "adapter + mini-SQL; real DuckDB-wasm backend injectable" }
 - { id: kernel.svc.rspack, title: "Rspack service", area: kernel, status: planned, notes: "no browser-wasm build of Rspack exists; documented ERR_NODERT_UNSUPPORTED" }
-- { id: kernel.persist.opfs, title: "OPFS persistence + CAS store", area: kernel, status: planned, spec: "node-host-engine §6.3-6.4 (K8)" }
+- { id: kernel.persist.opfs, title: "OPFS persistence + CAS store", area: kernel, status: shipped, level: tested, spec: "nano kernel.vfs.persist(path); node-host-engine §6.3-6.4 (K8)", since: "2026-11" }

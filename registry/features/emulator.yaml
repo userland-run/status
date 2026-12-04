@@ -13,7 +13,7 @@
 - { id: emulator.elf.load, title: ELF64 loader, area: emulator, status: shipped, level: tested, spec: nano/src/elf.rs, since: "2026-04" }
 - { id: emulator.tty.termios, title: TTY line discipline (termios), area: emulator, status: shipped, level: tested, spec: nano/src/tty.rs, since: "2026-05", notes: "ICANON/ECHO/ISIG; ONLCR on output" }
 - { id: emulator.term.vte, title: VTE terminal grid, area: emulator, status: shipped, level: tested, spec: nano/src/term.rs, since: "2026-05" }
-- { id: emulator.types.layout, title: Vm struct layout (host-shared offsets), area: emulator, status: shipped, level: tested, spec: nano/src/types.rs, since: "2026-04", notes: "size 12680; CWD@3680, a0@80, sp@16, status@528" }
+- { id: emulator.types.layout, title: Vm struct layout (host-shared offsets), area: emulator, status: shipped, level: tested, spec: nano/src/types.rs, since: "2026-04", notes: "ABI 2 (size 38400); hosts take every offset from the generated vm-layout.generated.mjs" }
 
 # ── Process / thread ─────────────────────────────────────────────────────────
 - { id: emulator.process.fork, title: "clone/fork", area: emulator, status: shipped, level: tested, syscall: 220, spec: nano/docs/syscalls.md, since: "2026-05" }
@@ -31,7 +31,7 @@
 - { id: emulator.syscall.readv, title: readv(2), area: emulator, status: shipped, level: implemented, syscall: 65 }
 - { id: emulator.syscall.writev, title: writev(2), area: emulator, status: shipped, level: tested, syscall: 66 }
 - { id: emulator.syscall.pread64, title: pread64(2), area: emulator, status: shipped, level: tested, syscall: 67, spec: "node v25 internalModuleReadJSON" }
-- { id: emulator.syscall.preadv, title: preadv(2), area: emulator, status: partial, level: implemented, syscall: 69, notes: "implemented but node uses pread64; thin direct coverage" }
+- { id: emulator.syscall.preadv, title: preadv(2), area: emulator, status: shipped, level: tested, syscall: 69, notes: "syscall differential vs Linux (fileio)" }
 - { id: emulator.syscall.lseek, title: lseek(2), area: emulator, status: shipped, level: tested, syscall: 62 }
 - { id: emulator.syscall.getdents64, title: getdents64(2), area: emulator, status: shipped, level: tested, syscall: 61 }
 - { id: emulator.syscall.newfstatat, title: newfstatat(2), area: emulator, status: shipped, level: tested, syscall: 79 }
@@ -50,16 +50,16 @@
 - { id: emulator.syscall.brk, title: brk(2), area: emulator, status: shipped, level: tested, syscall: 214 }
 - { id: emulator.syscall.mmap, title: mmap(2), area: emulator, status: shipped, level: tested, syscall: 222 }
 - { id: emulator.syscall.mremap, title: mremap(2), area: emulator, status: shipped, level: implemented, syscall: 216, notes: "in-place grow or MREMAP_MAYMOVE (V8 heap growth)" }
-- { id: emulator.syscall.munmap, title: munmap(2), area: emulator, status: partial, level: implemented, syscall: 215, notes: "stub no-op; bump allocator never frees" }
-- { id: emulator.syscall.mprotect, title: mprotect(2), area: emulator, status: partial, level: implemented, syscall: 226, notes: "stub returns 0" }
-- { id: emulator.syscall.madvise, title: madvise(2), area: emulator, status: partial, level: implemented, syscall: 233, notes: "stub returns 0" }
+- { id: emulator.syscall.munmap, title: munmap(2), area: emulator, status: shipped, level: tested, syscall: 215, notes: "frees the range for reuse and unmaps its pages (a later access is SIGSEGV)" }
+- { id: emulator.syscall.mprotect, title: mprotect(2), area: emulator, status: shipped, level: tested, syscall: 226, notes: "per-page permissions, enforced on loads, stores and fetches" }
+- { id: emulator.syscall.madvise, title: madvise(2), area: emulator, status: shipped, level: tested, syscall: 233, notes: "MADV_DONTNEED zeroes (or re-reads a file mapping); other advice accepted" }
 
 # ── Epoll / event / sockets (virtual server) ─────────────────────────────────
 - { id: emulator.syscall.epoll, title: epoll (create1/ctl/pwait), area: emulator, status: shipped, level: implemented, syscall: 22 }
 - { id: emulator.syscall.eventfd2, title: eventfd2(2), area: emulator, status: shipped, level: implemented, syscall: 19 }
-- { id: emulator.syscall.ppoll, title: ppoll(2), area: emulator, status: partial, level: implemented, syscall: 73, notes: "stub returns 0" }
+- { id: emulator.syscall.ppoll, title: ppoll(2), area: emulator, status: shipped, level: tested, syscall: 73, notes: "readiness of pipes, the terminal, files, sockets, eventfd and timerfd" }
 - { id: emulator.net.socket, title: socket (AF_INET/INET6), area: emulator, status: shipped, level: implemented, syscall: 198, notes: "AF_UNIX -> EAFNOSUPPORT" }
-- { id: emulator.net.socketpair, title: socketpair(2), area: emulator, status: planned, level: specified, syscall: 199, notes: "ENOSYS — not supported" }
+- { id: emulator.net.socketpair, title: socketpair(2), area: emulator, status: shipped, level: tested, syscall: 199 }
 - { id: emulator.net.bind-listen-accept, title: bind / listen / accept4, area: emulator, status: shipped, level: implemented, syscall: 242 }
 - { id: emulator.net.connect, title: connect(2), area: emulator, status: shipped, level: implemented, syscall: 203 }
 - { id: emulator.net.sendto-recvfrom, title: sendto / recvfrom, area: emulator, status: shipped, level: implemented, syscall: 206 }
@@ -69,7 +69,16 @@
 - { id: emulator.syscall.fcntl, title: fcntl(2), area: emulator, status: shipped, level: tested, syscall: 25 }
 - { id: emulator.syscall.dup, title: dup / dup3, area: emulator, status: shipped, level: tested, syscall: 23 }
 - { id: emulator.syscall.uname, title: uname(2), area: emulator, status: shipped, level: tested, syscall: 160 }
-- { id: emulator.syscall.getrandom, title: getrandom(2), area: emulator, status: shipped, level: implemented, syscall: 278, notes: "host Math.random via emscripten_random" }
+- { id: emulator.syscall.getrandom, title: getrandom(2), area: emulator, status: shipped, level: tested, syscall: 278, notes: "the host's CSPRNG (crypto.getRandomValues)" }
 - { id: emulator.syscall.clock-gettime, title: clock_gettime(2), area: emulator, status: shipped, level: tested, syscall: 113 }
 - { id: emulator.syscall.prlimit64, title: prlimit64(2), area: emulator, status: shipped, level: implemented, syscall: 261 }
-- { id: emulator.signal.stubs, title: signal syscalls (sigaction/procmask/kill), area: emulator, status: partial, level: implemented, syscall: 134, notes: "stubs return 0; handlers never delivered" }
+- { id: emulator.signal.stubs, title: signal syscalls (sigaction/procmask/kill), area: emulator, status: deprecated, level: implemented, syscall: 134, superseded_by: emulator.signal.delivery }
+- { id: emulator.signal.delivery, title: "POSIX signals: rt_sigframe handlers, masks, SA_RESTART, sigaltstack, SIGCHLD/SIGPIPE/SIGALRM", area: emulator, status: shipped, level: tested, syscall: 134, spec: nano/docs/syscalls.md, since: "2026-11" }
+- { id: emulator.mem.fault, title: "guest faults raise SIGSEGV / SIGILL / SIGTRAP (si_addr, MAPERR/ACCERR)", area: emulator, status: shipped, level: tested, spec: nano/runners/riscv/src/mem.rs, since: "2026-11" }
+- { id: emulator.process.groups, title: "process groups, sessions, job control (setpgid/setsid, kill(-pgid), TIOCSPGRP)", area: emulator, status: shipped, level: tested, syscall: 154, spec: nano/runners/riscv/host/tty-device.mjs, since: "2026-11" }
+- { id: emulator.process.instances, title: "concurrent processes: each process its own wasm instance (fork: instances)", area: emulator, status: shipped, level: tested, spec: nano/docs/concurrency.md, since: "2026-11" }
+- { id: emulator.process.parallel, title: "parallel processes in Workers (opt-in: parallel: true)", area: emulator, status: shipped, level: tested, spec: nano/docs/concurrency.md, since: "2026-11" }
+- { id: emulator.elf.interp, title: "dynamically linked programs (PT_INTERP; Alpine musl userland)", area: emulator, status: shipped, level: tested, spec: nano/runners/riscv/src/elf.rs, since: "2026-11" }
+- { id: emulator.syscall.statfs, title: "statfs / fstatfs", area: emulator, status: shipped, level: tested, syscall: 43, since: "2026-11" }
+- { id: emulator.snapshot, title: "VM snapshot / restore (RAM, registers, VFS, sockets)", area: emulator, status: shipped, level: tested, spec: nano/docs/js-api.md }
+- { id: emulator.host.isolation, title: "runs on a page without cross-origin isolation (worker tiers fail with an actionable error)", area: emulator, status: shipped, level: tested, spec: nano/docs/browser-support.md, since: "2026-11" }
