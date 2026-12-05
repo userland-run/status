@@ -69,6 +69,19 @@
 - { id: catalog.recipe.jfmt, title: "jfmt (JSON formatter, node-app)", area: catalog, status: partial, since: "2026-07", notes: "kind:node-app seed — pure-ESM JSON pretty-printer that runs on the host Node engine. Builds + conforms (capture-verdict, host node) + packages to tier=node. PENDING: CDN publish" }
 - { id: catalog.recipe.calc, title: "calc (arithmetic, boa-app)", area: catalog, status: partial, since: "2026-07", notes: "kind:boa-app seed — sandboxed pure-ECMAScript evaluator (6*7→42) on the Boa runner. Builds + conforms (capture-verdict, Boa) + packages to tier=boa. PENDING: CDN publish" }
 
+# Recipes the catalog conforms and publishes results for; registered after the fact
+# (publish-results rejected their results as unknown ids).
+- { id: catalog.recipe.exifstrip, title: "exifstrip 0.1.0", area: catalog, status: shipped, since: "2026-10" }
+- { id: catalog.recipe.git, title: "git 2.47.1", area: catalog, status: shipped, since: "2026-07" }
+- { id: catalog.recipe.imagemagick, title: "ImageMagick 7.1.2-33", area: catalog, status: shipped, since: "2026-10" }
+- { id: catalog.recipe.jj, title: "jj 1.9.2", area: catalog, status: shipped, since: "2026-11" }
+- { id: catalog.recipe.jsonxf, title: "jsonxf 1.1.1", area: catalog, status: shipped, since: "2026-11" }
+- { id: catalog.recipe.pdfcpu, title: "pdfcpu 0.16.1", area: catalog, status: shipped, since: "2026-10" }
+- { id: catalog.recipe.shellharden, title: "shellharden 4.3.2", area: catalog, status: shipped, since: "2026-11" }
+- { id: catalog.recipe.sqlite3, title: "sqlite3 3.54.0", area: catalog, status: shipped, since: "2026-10" }
+- { id: catalog.recipe.typos, title: "typos 1.52.2", area: catalog, status: shipped, since: "2026-11" }
+- { id: catalog.recipe.zet, title: "zet 2.1.0", area: catalog, status: shipped, since: "2026-11" }
+
 # Network-bridge story (Tier 1 + 1.5) and bottling.
 - { id: catalog.net.bridge, title: "host-fetch bridge (/dev/__net__)", area: catalog, status: shipped, since: "2026-06", notes: "Tier-1 HTTP via host fetch; verified guest GET example.com" }
 - { id: catalog.net.cors-proxy, title: "Tier-1.5 CORS-proxy Worker", area: catalog, status: shipped, since: "2026-06" }

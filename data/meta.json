@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-11-30T11:14:10.031Z",
+  "generated_at": "2026-12-05T07:50:07.456Z",
   "generator_version": 1,
   "sources": [
     {
       "source": "nano",
       "suite": "cargo-unit",
       "commit": "145be72",
-      "age_min": 0,
-      "health": "ok"
+      "age_min": 6996,
+      "health": "silent"
     },
     {
       "source": "nano",
       "suite": "node-harness",
       "commit": "b6e902b",
-      "age_min": 5,
-      "health": "ok"
+      "age_min": 7001,
+      "health": "silent"
     },
     {
       "source": "sdk",
       "suite": "sdk-unit",
       "commit": "ae40545",
-      "age_min": 59479,
+      "age_min": 66475,
       "health": "silent"
     },
     {
       "source": "terminal",
       "suite": "playwright-e2e",
       "commit": "22abb55",
-      "age_min": 3253,
+      "age_min": 10249,
       "health": "silent"
     },
     {
       "source": "catalog",
       "suite": "catalog-conformance",
       "commit": "d4c467c",
-      "age_min": 71950,
+      "age_min": 78946,
       "health": "silent"
     },
     {
