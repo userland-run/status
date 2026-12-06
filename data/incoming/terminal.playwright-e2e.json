@@ -2,10 +2,10 @@
   "contract": 1,
   "source": "terminal",
   "suite": "playwright-e2e",
-  "commit": "80aa775",
+  "commit": "07e777d",
   "branch": "main",
-  "run_id": "47492261419",
-  "finished_at": "2026-12-05T07:06:54.747Z",
+  "run_id": "47621544890",
+  "finished_at": "2026-12-06T07:11:55.143Z",
   "results": [
     {
       "test_id": "tests/e2e/assistant.spec.ts::assistant pane opens, resizes, and the composer renders",
@@ -13,7 +13,7 @@
         "terminal.assistant.panel"
       ],
       "status": "passed",
-      "duration_ms": 1824,
+      "duration_ms": 1855,
       "retries": 0
     },
     {
@@ -22,7 +22,7 @@
         "terminal.assistant.modes"
       ],
       "status": "passed",
-      "duration_ms": 1656,
+      "duration_ms": 1662,
       "retries": 0
     },
     {
@@ -31,7 +31,7 @@
         "terminal.assistant.modelpicker"
       ],
       "status": "passed",
-      "duration_ms": 1565,
+      "duration_ms": 1626,
       "retries": 0
     },
     {
@@ -40,7 +40,7 @@
         "terminal.layout.split"
       ],
       "status": "passed",
-      "duration_ms": 1520,
+      "duration_ms": 1595,
       "retries": 0
     },
     {
@@ -49,7 +49,7 @@
         "terminal.assistant.footer"
       ],
       "status": "passed",
-      "duration_ms": 1407,
+      "duration_ms": 1440,
       "retries": 0
     },
     {
@@ -59,7 +59,7 @@
         "terminal.cli.echo"
       ],
       "status": "passed",
-      "duration_ms": 1401,
+      "duration_ms": 1482,
       "retries": 0
     },
     {
@@ -68,7 +68,7 @@
         "terminal.a11y.mirror"
       ],
       "status": "passed",
-      "duration_ms": 1717,
+      "duration_ms": 1433,
       "retries": 0
     },
     {
@@ -77,7 +77,7 @@
         "terminal.a11y.mirror"
       ],
       "status": "passed",
-      "duration_ms": 1306,
+      "duration_ms": 1305,
       "retries": 0
     },
     {
@@ -86,7 +86,7 @@
         "terminal.palette.command"
       ],
       "status": "passed",
-      "duration_ms": 1655,
+      "duration_ms": 1551,
       "retries": 0
     },
     {
@@ -95,7 +95,7 @@
         "terminal.files.localfs"
       ],
       "status": "passed",
-      "duration_ms": 2157,
+      "duration_ms": 2107,
       "retries": 0
     }
   ]
