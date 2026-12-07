@@ -1,41 +1,56 @@
 {
-  "generated_at": "2026-10-11T14:39:59.109Z",
+  "generated_at": "2026-12-06T06:42:35.729Z",
   "generator_version": 1,
   "sources": [
     {
       "source": "nano",
       "suite": "cargo-unit",
-      "commit": "b3fd06a",
-      "age_min": 90,
+      "commit": "4327e6a",
+      "age_min": 0,
       "health": "ok"
     },
     {
       "source": "nano",
       "suite": "node-harness",
-      "commit": "46210dc",
-      "age_min": 314,
+      "commit": "6daa812",
+      "age_min": 1161,
       "health": "ok"
     },
     {
       "source": "sdk",
       "suite": "sdk-unit",
-      "commit": "ae40545",
-      "age_min": 24,
+      "commit": "7778842",
+      "age_min": 1419,
       "health": "ok"
     },
     {
       "source": "terminal",
       "suite": "playwright-e2e",
-      "commit": "21464e9",
-      "age_min": 162,
+      "commit": "80aa775",
+      "age_min": 1415,
       "health": "ok"
     },
     {
       "source": "catalog",
       "suite": "catalog-conformance",
       "commit": "d4c467c",
-      "age_min": 156,
-      "health": "ok"
+      "age_min": 80318,
+      "health": "silent"
+    },
+    {
+      "source": "nano",
+      "suite": "browser-chromium",
+      "health": "unknown"
+    },
+    {
+      "source": "nano",
+      "suite": "browser-firefox",
+      "health": "unknown"
+    },
+    {
+      "source": "nano",
+      "suite": "browser-webkit",
+      "health": "unknown"
     }
   ]
 }
