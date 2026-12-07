@@ -2,10 +2,10 @@
   "contract": 1,
   "source": "sdk",
   "suite": "sdk-unit",
-  "commit": "39effe4",
+  "commit": "91f1c9b",
   "branch": "main",
-  "run_id": "47621307709",
-  "finished_at": "2026-12-06T07:08:16.999Z",
+  "run_id": "47860376579",
+  "finished_at": "2026-12-07T15:57:54.233Z",
   "results": [
     {
       "test_id": "agent.test.mjs::defaults register only read tools [feat:sdk.agent.tools]",
@@ -31,7 +31,7 @@
         "sdk.agent.tools"
       ],
       "status": "passed",
-      "duration_ms": 1,
+      "duration_ms": 0,
       "retries": 0
     },
     {
@@ -40,7 +40,7 @@
         "sdk.agent.tools"
       ],
       "status": "passed",
-      "duration_ms": 5,
+      "duration_ms": 9,
       "retries": 0
     },
     {
@@ -67,7 +67,7 @@
         "sdk.agent.tools"
       ],
       "status": "passed",
-      "duration_ms": 0,
+      "duration_ms": 1,
       "retries": 0
     },
     {
@@ -85,7 +85,7 @@
         "sdk.agent.webmcp"
       ],
       "status": "passed",
-      "duration_ms": 0,
+      "duration_ms": 1,
       "retries": 0
     },
     {
@@ -94,7 +94,7 @@
         "sdk.agent.tools"
       ],
       "status": "passed",
-      "duration_ms": 305,
+      "duration_ms": 459,
       "retries": 0
     },
     {
@@ -103,7 +103,7 @@
         "sdk.code.run"
       ],
       "status": "passed",
-      "duration_ms": 232,
+      "duration_ms": 267,
       "retries": 0
     },
     {
@@ -112,7 +112,7 @@
         "sdk.code.exec"
       ],
       "status": "passed",
-      "duration_ms": 95,
+      "duration_ms": 163,
       "retries": 0
     },
     {
@@ -121,7 +121,7 @@
         "sdk.code.exec"
       ],
       "status": "passed",
-      "duration_ms": 1,
+      "duration_ms": 2,
       "retries": 0
     },
     {
@@ -130,7 +130,7 @@
         "sdk.code.exec"
       ],
       "status": "passed",
-      "duration_ms": 60,
+      "duration_ms": 110,
       "retries": 0
     },
     {
@@ -139,7 +139,7 @@
         "sdk.node.runtime"
       ],
       "status": "skipped",
-      "duration_ms": 0,
+      "duration_ms": 1,
       "retries": 0
     },
     {
@@ -166,7 +166,7 @@
         "sdk.scripting.eval"
       ],
       "status": "passed",
-      "duration_ms": 216,
+      "duration_ms": 317,
       "retries": 0
     },
     {
@@ -175,7 +175,7 @@
         "sdk.scripting.eval"
       ],
       "status": "passed",
-      "duration_ms": 4,
+      "duration_ms": 6,
       "retries": 0
     },
     {
@@ -184,7 +184,7 @@
         "sdk.scripting.capability"
       ],
       "status": "passed",
-      "duration_ms": 1,
+      "duration_ms": 2,
       "retries": 0
     },
     {
@@ -193,7 +193,7 @@
         "sdk.scripting.capability"
       ],
       "status": "passed",
-      "duration_ms": 6,
+      "duration_ms": 13,
       "retries": 0
     },
     {
@@ -202,7 +202,7 @@
         "sdk.serve.http"
       ],
       "status": "passed",
-      "duration_ms": 189,
+      "duration_ms": 273,
       "retries": 0
     },
     {
@@ -211,7 +211,7 @@
         "sdk.serve.http"
       ],
       "status": "passed",
-      "duration_ms": 0,
+      "duration_ms": 1,
       "retries": 0
     },
     {
@@ -220,7 +220,7 @@
         "sdk.serve.http"
       ],
       "status": "passed",
-      "duration_ms": 4,
+      "duration_ms": 6,
       "retries": 0
     },
     {
@@ -229,7 +229,7 @@
         "sdk.shell.session"
       ],
       "status": "passed",
-      "duration_ms": 195,
+      "duration_ms": 279,
       "retries": 0
     },
     {
@@ -238,7 +238,7 @@
         "sdk.shell.session"
       ],
       "status": "passed",
-      "duration_ms": 47,
+      "duration_ms": 79,
       "retries": 0
     },
     {
@@ -247,7 +247,7 @@
         "sdk.shell.session"
       ],
       "status": "passed",
-      "duration_ms": 2,
+      "duration_ms": 3,
       "retries": 0
     },
     {
@@ -256,7 +256,7 @@
         "sdk.mode.terminal"
       ],
       "status": "passed",
-      "duration_ms": 182,
+      "duration_ms": 269,
       "retries": 0
     },
     {
@@ -274,7 +274,7 @@
         "sdk.mode.terminal"
       ],
       "status": "passed",
-      "duration_ms": 7,
+      "duration_ms": 9,
       "retries": 0
     },
     {
@@ -283,7 +283,7 @@
         "sdk.vfs.rw"
       ],
       "status": "passed",
-      "duration_ms": 182,
+      "duration_ms": 274,
       "retries": 0
     },
     {
@@ -301,7 +301,7 @@
         "sdk.vfs.rw"
       ],
       "status": "passed",
-      "duration_ms": 69,
+      "duration_ms": 124,
       "retries": 0
     },
     {
